@@ -34,9 +34,11 @@
       <div class="columns is-centered">
         <div class="column has-text-centered">
           <!-- Title. -->
-          <h1 class="title is-1 publication-title">
+          <h1 class="title is-2 publication-title">
             <img src="" alt="" style="height: 1.5em; vertical-align: middle;">
-            Supplementary Material for <br> FreqGS: Frequency-Guided Gaussian Splatting for High-Fidelity Novel View Synthesis from Monocular Street Scenes
+            FreqGS: Frequency-Guided Gaussian Splatting
+            <br> for High-Fidelity Novel View Synthesis
+            <br> from Monocular Street Scenes
           </h1>
           <!--/ Title. -->
         </div>
@@ -102,6 +104,34 @@
   </div>
 </section>
 <!--/ Abstract. -->
+
+
+
+<!-- Method. -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered" style="margin-bottom: 0;">
+      <div class="column is-full">
+        <h2 class="title is-3" style="font-weight: bold; margin-bottom: 20px;">Method</h2>
+        <div class="content has-text-justified">
+          <div class="content has-text-centered">
+            <img src="./static/images/overview.jpg"
+                 style="width: 100%; max-width: 100%; height: auto; border-radius: 16px;"
+                 alt=""/>
+          </div>
+          <p>
+            The framework takes a forward-moving monocular image sequence as input and reconstructs the scene using
+            adaptive neural Gaussian anchors. It first initializes anchors with semantic, depth, and
+            frequency guidance, then optimizes them using color, depth, and frequency-aware losses. During training,
+            image-space errors are back-projected into a 3D error volume to insert new anchors in poorly
+            reconstructed regions, improving fine-detail reconstruction.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!--/ Method. -->
 
 
 
