@@ -1,0 +1,1092 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Title</title>
+
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
+
+  <link rel="stylesheet" href="./static/css/bulma.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-carousel.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-slider.min.css">
+  <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="./static/css/index.css">
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script defer src="./static/js/fontawesome.all.min.js"></script>
+  <script src="./static/js/bulma-carousel.min.js"></script>
+  <script src="./static/js/bulma-slider.min.js"></script>
+  <script src="./static/js/index.js"></script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+
+
+<body>
+
+<!-- Title/Authors/Icons. -->
+<section class="hero">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered">
+        <div class="column has-text-centered">
+          <!-- Title. -->
+          <h1 class="title is-1 publication-title">
+            <img src="" alt="" style="height: 1.5em; vertical-align: middle;">
+            Supplementary Material for <br> FreqGS: Frequency-Guided Gaussian Splatting for High-Fidelity Novel View Synthesis from Monocular Street Scenes
+          </h1>
+          <!--/ Title. -->
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!--/ Title/Authors/Icons. -->
+
+
+
+<!-- Headline. -->
+<section class="hero teaser">
+  <div class="container is-max-desktop">
+    <div class="hero-body">
+
+      <div class="content has-text-centered">
+        <img src="static/images/headline.jpg"
+             style="width: 100%; height: auto; margin-bottom: 20px; border-radius: 16px;"
+             alt="Sample Image."/>
+      </div>
+
+      <h2 class="subtitle has-text-centered">
+        <div class="content has-text-justified">
+          <b><span class="dnerf">The</span></b> proposed method improves high-frequency reconstruction in
+          forward-moving monocular street scenes. Compared with prior methods, our approach better preserves lane
+          markings, potholes, drain covers, and fine structures, producing sharper and more photorealistic renderings.
+        </div>
+      </h2>
+
+    </div>
+  </div>
+</section>
+<!--/ Headline. -->
+
+
+
+<!-- Abstract. -->
+<section class="section hero is-light">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Abstract</h2>
+        <div class="content has-text-justified">
+          <p>
+            3D Gaussian Splatting (3DGS) has enabled real-time novel view synthesis with high visual quality.
+            However, in urban street scenes, existing methods often struggle to reconstruct fine structures and
+            high-frequency details due to sparse SfM initialization and local densification heuristics, resulting
+            in incomplete coverage and over-smoothed renderings. To address these limitations, we propose a novel
+            method that jointly leverages region-aware frequency-guided initialization and an error volume-based
+            densification strategy for high-fidelity street-scene reconstruction. Our initialization performs
+            frequency-guided pixel sampling within partitioned regions, improving both fine-detail representation
+            and coverage in low-texture areas. Our densification aggregates color and frequency discrepancies in
+            3D space to construct an error volume, from which new anchors are selectively introduced in
+            under-reconstructed regions. We further construct a frequency-derived pseudo-normal supervision to
+            enhance structural consistency. Experiments on public datasets demonstrate that our method achieves
+            superior rendering fidelity and preserves fine-scale details more effectively than existing
+            3DGS-based approaches.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!--/ Abstract. -->
+
+
+
+<!-- Results 1. -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered" style="margin-bottom: 0;">
+      <div class="column is-full">
+        <h2 class="title is-3">Comparisons with Previous Methods</h2>
+        <div class="content has-text-justified">
+          <p>
+            Qualitative comparison on novel view synthesis. Compared with previous approaches, our method better
+            preserves fine road structures and high-frequency details in the highlighted regions, producing sharper
+            renderings with reduced blur artifacts.
+          </p>
+        </div>
+        <div class="columns is-centered">
+
+          <!-- Row 1. -->
+          <div class="column">
+            <div class="content">
+              <div class="columns is-centered">
+                <div class="column is-full-width">
+
+                  <div id="example1" class="bal-container-small">
+                    <div class="bal-after">
+                      <img src="./static/images/000023_ours.png">
+                      <div class="bal-afterPosition afterLabel">
+                        Ours
+                      </div>
+                    </div>
+
+                    <div class="bal-before">
+                      <div class="bal-before-inset">
+                      <img src="static/images/000023_3dgs.png">
+                        <div class="bal-beforePosition beforeLabel">
+                          3DGS
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="bal-handle">
+                      <span class=" handle-left-arrow"></span>
+                      <span class="handle-right-arrow"></span>
+                    </div>
+                  </div>
+
+
+                  <div id="example2" class="bal-container-small">
+                    <div class="bal-after">
+                      <img src="./static/images/000023_ours.png">
+                      <div class="bal-afterPosition afterLabel">
+                        Ours
+                      </div>
+                    </div>
+
+                    <div class="bal-before">
+                      <div class="bal-before-inset">
+                      <img src="./static/images/000023_gaussianpro.png">
+                        <div class="bal-beforePosition beforeLabel">
+                          GaussianPro
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="bal-handle">
+                      <span class=" handle-left-arrow"></span>
+                      <span class="handle-right-arrow"></span>
+                    </div>
+                  </div>
+
+
+                  <div id="example3" class="bal-container-small">
+                    <div class="bal-after">
+                      <img src="./static/images/000023_ours.png">
+                      <div class="bal-afterPosition afterLabel">
+                        Ours
+                      </div>
+                    </div>
+
+                    <div class="bal-before">
+                      <div class="bal-before-inset">
+                      <img src="./static/images/000023_gs_lpm.png">
+                        <div class="bal-beforePosition beforeLabel">
+                          GS-LPM
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="bal-handle">
+                      <span class=" handle-left-arrow"></span>
+                      <span class="handle-right-arrow"></span>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+          </div>
+          <!--/ Row 1. -->
+
+          <!-- Row 2. -->
+          <div class="column">
+            <div class="columns is-centered">
+              <div class="column content">
+
+                <div id="example4" class="bal-container-small">
+                  <div class="bal-after">
+                    <img src="./static/images/000023_ours.png">
+                    <div class="bal-afterPosition afterLabel">
+                      Ours
+                    </div>
+                  </div>
+
+                  <div class="bal-before">
+                    <div class="bal-before-inset">
+                    <img src="./static/images/000023_scaffold_gs.png">
+                      <div class="bal-beforePosition beforeLabel">
+                        Scaffold-GS
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="bal-handle">
+                    <span class=" handle-left-arrow"></span>
+                    <span class="handle-right-arrow"></span>
+                  </div>
+                </div>
+
+                <div id="example5" class="bal-container-small">
+                  <div class="bal-after">
+                    <img src="./static/images/000023_ours.png">
+                    <div class="bal-afterPosition afterLabel">
+                      Ours
+                    </div>
+                  </div>
+
+                  <div class="bal-before">
+                    <div class="bal-before-inset">
+                    <img src="./static/images/000023_pixel_gs.png">
+                      <div class="bal-beforePosition beforeLabel">
+                        Pixel-GS
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="bal-handle">
+                    <span class=" handle-left-arrow"></span>
+                    <span class="handle-right-arrow"></span>
+                  </div>
+                </div>
+
+
+                <div id="example6" class="bal-container-small">
+                  <div class="bal-after">
+                    <img src="./static/images/000023_ours.png">
+                    <div class="bal-afterPosition afterLabel">
+                      Ours
+                    </div>
+                  </div>
+
+                  <div class="bal-before">
+                    <div class="bal-before-inset">
+                    <img src="./static/images/000023_gt.png">
+                      <div class="bal-beforePosition beforeLabel">
+                        Ground Truth
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="bal-handle">
+                    <span class=" handle-left-arrow"></span>
+                    <span class="handle-right-arrow"></span>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+          <!--/ Row 2. -->
+        </div>
+
+
+
+
+
+        <div class="columns is-centered">
+
+          <!-- Row 1. -->
+          <div class="column">
+            <div class="content">
+              <div class="columns is-centered">
+                <div class="column is-full-width">
+
+                  <div id="example7" class="bal-container-small">
+                    <div class="bal-after">
+                      <img src="./static/images/00023_ours.png">
+                      <div class="bal-afterPosition afterLabel">
+                        Ours
+                      </div>
+                    </div>
+
+                    <div class="bal-before">
+                      <div class="bal-before-inset">
+                      <img src="static/images/00023_3dgs.png">
+                        <div class="bal-beforePosition beforeLabel">
+                          3DGS
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="bal-handle">
+                      <span class=" handle-left-arrow"></span>
+                      <span class="handle-right-arrow"></span>
+                    </div>
+                  </div>
+
+
+                  <div id="example8" class="bal-container-small">
+                    <div class="bal-after">
+                      <img src="./static/images/00023_ours.png">
+                      <div class="bal-afterPosition afterLabel">
+                        Ours
+                      </div>
+                    </div>
+
+                    <div class="bal-before">
+                      <div class="bal-before-inset">
+                      <img src="./static/images/00023_gaussianpro.png">
+                        <div class="bal-beforePosition beforeLabel">
+                          GaussianPro
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="bal-handle">
+                      <span class=" handle-left-arrow"></span>
+                      <span class="handle-right-arrow"></span>
+                    </div>
+                  </div>
+
+
+                  <div id="example9" class="bal-container-small">
+                    <div class="bal-after">
+                      <img src="./static/images/00023_ours.png">
+                      <div class="bal-afterPosition afterLabel">
+                        Ours
+                      </div>
+                    </div>
+
+                    <div class="bal-before">
+                      <div class="bal-before-inset">
+                      <img src="./static/images/00023_gs_lpm.png">
+                        <div class="bal-beforePosition beforeLabel">
+                          GS-LPM
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="bal-handle">
+                      <span class=" handle-left-arrow"></span>
+                      <span class="handle-right-arrow"></span>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+          </div>
+          <!--/ Row 1. -->
+
+          <!-- Row 2. -->
+          <div class="column">
+            <div class="columns is-centered">
+              <div class="column content">
+
+                <div id="example10" class="bal-container-small">
+                  <div class="bal-after">
+                    <img src="./static/images/00023_ours.png">
+                    <div class="bal-afterPosition afterLabel">
+                      Ours
+                    </div>
+                  </div>
+
+                  <div class="bal-before">
+                    <div class="bal-before-inset">
+                    <img src="./static/images/00023_scaffold_gs.png">
+                      <div class="bal-beforePosition beforeLabel">
+                        Scaffold-GS
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="bal-handle">
+                    <span class=" handle-left-arrow"></span>
+                    <span class="handle-right-arrow"></span>
+                  </div>
+                </div>
+
+                <div id="example11" class="bal-container-small">
+                  <div class="bal-after">
+                    <img src="./static/images/00023_ours.png">
+                    <div class="bal-afterPosition afterLabel">
+                      Ours
+                    </div>
+                  </div>
+
+                  <div class="bal-before">
+                    <div class="bal-before-inset">
+                    <img src="./static/images/00023_pixel_gs.png">
+                      <div class="bal-beforePosition beforeLabel">
+                        Pixel-GS
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="bal-handle">
+                    <span class=" handle-left-arrow"></span>
+                    <span class="handle-right-arrow"></span>
+                  </div>
+                </div>
+
+
+                <div id="example12" class="bal-container-small">
+                  <div class="bal-after">
+                    <img src="./static/images/00023_ours.png">
+                    <div class="bal-afterPosition afterLabel">
+                      Ours
+                    </div>
+                  </div>
+
+                  <div class="bal-before">
+                    <div class="bal-before-inset">
+                    <img src="./static/images/00023_gt.png">
+                      <div class="bal-beforePosition beforeLabel">
+                        Ground Truth
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="bal-handle">
+                    <span class=" handle-left-arrow"></span>
+                    <span class="handle-right-arrow"></span>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+          <!--/ Row 2. -->
+        </div>
+
+
+
+
+
+
+        <div class="columns is-centered">
+
+          <!-- Row 1. -->
+          <div class="column">
+            <div class="content">
+              <div class="columns is-centered">
+                <div class="column is-full-width">
+
+                  <div id="example13" class="bal-container-small">
+                    <div class="bal-after">
+                      <img src="./static/images/00001_ours.png">
+                      <div class="bal-afterPosition afterLabel">
+                        Ours
+                      </div>
+                    </div>
+
+                    <div class="bal-before">
+                      <div class="bal-before-inset">
+                      <img src="static/images/00001_3dgs.png">
+                        <div class="bal-beforePosition beforeLabel">
+                          3DGS
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="bal-handle">
+                      <span class=" handle-left-arrow"></span>
+                      <span class="handle-right-arrow"></span>
+                    </div>
+                  </div>
+
+
+                  <div id="example14" class="bal-container-small">
+                    <div class="bal-after">
+                      <img src="./static/images/00001_ours.png">
+                      <div class="bal-afterPosition afterLabel">
+                        Ours
+                      </div>
+                    </div>
+
+                    <div class="bal-before">
+                      <div class="bal-before-inset">
+                      <img src="./static/images/00001_gaussianpro.png">
+                        <div class="bal-beforePosition beforeLabel">
+                          GaussianPro
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="bal-handle">
+                      <span class=" handle-left-arrow"></span>
+                      <span class="handle-right-arrow"></span>
+                    </div>
+                  </div>
+
+
+                  <div id="example15" class="bal-container-small">
+                    <div class="bal-after">
+                      <img src="./static/images/00001_ours.png">
+                      <div class="bal-afterPosition afterLabel">
+                        Ours
+                      </div>
+                    </div>
+
+                    <div class="bal-before">
+                      <div class="bal-before-inset">
+                      <img src="./static/images/00001_gs_lpm.png">
+                        <div class="bal-beforePosition beforeLabel">
+                          GS-LPM
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="bal-handle">
+                      <span class=" handle-left-arrow"></span>
+                      <span class="handle-right-arrow"></span>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+          </div>
+          <!--/ Row 1. -->
+
+          <!-- Row 2. -->
+          <div class="column">
+            <div class="columns is-centered">
+              <div class="column content">
+
+                <div id="example16" class="bal-container-small">
+                  <div class="bal-after">
+                    <img src="./static/images/00001_ours.png">
+                    <div class="bal-afterPosition afterLabel">
+                      Ours
+                    </div>
+                  </div>
+
+                  <div class="bal-before">
+                    <div class="bal-before-inset">
+                    <img src="./static/images/00001_scaffold_gs.png">
+                      <div class="bal-beforePosition beforeLabel">
+                        Scaffold-GS
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="bal-handle">
+                    <span class=" handle-left-arrow"></span>
+                    <span class="handle-right-arrow"></span>
+                  </div>
+                </div>
+
+                <div id="example17" class="bal-container-small">
+                  <div class="bal-after">
+                    <img src="./static/images/00001_ours.png">
+                    <div class="bal-afterPosition afterLabel">
+                      Ours
+                    </div>
+                  </div>
+
+                  <div class="bal-before">
+                    <div class="bal-before-inset">
+                    <img src="./static/images/00001_pixel_gs.png">
+                      <div class="bal-beforePosition beforeLabel">
+                        Pixel-GS
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="bal-handle">
+                    <span class=" handle-left-arrow"></span>
+                    <span class="handle-right-arrow"></span>
+                  </div>
+                </div>
+
+
+                <div id="example18" class="bal-container-small">
+                  <div class="bal-after">
+                    <img src="./static/images/00001_ours.png">
+                    <div class="bal-afterPosition afterLabel">
+                      Ours
+                    </div>
+                  </div>
+
+                  <div class="bal-before">
+                    <div class="bal-before-inset">
+                    <img src="./static/images/00001_gt.png">
+                      <div class="bal-beforePosition beforeLabel">
+                        Ground Truth
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="bal-handle">
+                    <span class=" handle-left-arrow"></span>
+                    <span class="handle-right-arrow"></span>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+          <!--/ Row 2. -->
+        </div>
+
+
+
+      </div>
+    </div>
+  </div>
+</section>
+<!--/ Results 1. -->
+
+
+
+
+
+
+
+<!-- Results 2. -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-full">
+        <p>
+          Please refresh the page if you notice any misalignment between video pairs.
+        </p>
+        <br>
+
+        <div id="videoCompare1" class="bal-container-small video-compare-container">
+
+          <!-- Right/full video -->
+          <div class="bal-after">
+            <video muted loop playsinline>
+              <source src="./static/videos/ours_362.mp4" type="video/mp4">
+            </video>
+            <div class="bal-afterPosition videoAfterLabel">Ours</div>
+          </div>
+
+          <!-- Left/clipped video -->
+          <div class="bal-before">
+            <div class="bal-before-inset">
+              <video muted loop playsinline>
+                <source src="./static/videos/gs-lpm_362.mp4" type="video/mp4">
+              </video>
+              <div class="bal-beforePosition videoBeforeLabel">GS-LPM</div>
+            </div>
+          </div>
+
+          <div class="bal-handle">
+            <span class="handle-left-arrow"></span>
+            <span class="handle-right-arrow"></span>
+          </div>
+
+        </div>
+        <button class="video-toggle-btn" onclick="toggleCompareVideo('videoCompare1')">
+          Play / Pause
+        </button>
+
+
+
+        <div id="videoCompare2" class="bal-container-small video-compare-container">
+
+          <!-- Right/full video -->
+          <div class="bal-after">
+            <video muted loop playsinline>
+              <source src="./static/videos/ours_362.mp4" type="video/mp4">
+            </video>
+            <div class="bal-afterPosition videoAfterLabel">Ours</div>
+          </div>
+
+          <!-- Left/clipped video -->
+          <div class="bal-before">
+            <div class="bal-before-inset">
+              <video muted loop playsinline>
+                <source src="./static/videos/pixelgs_362.mp4" type="video/mp4">
+              </video>
+              <div class="bal-beforePosition videoBeforeLabel">Pixel-GS</div>
+            </div>
+          </div>
+
+          <div class="bal-handle">
+            <span class="handle-left-arrow"></span>
+            <span class="handle-right-arrow"></span>
+          </div>
+
+        </div>
+        <button class="video-toggle-btn" onclick="toggleCompareVideo('videoCompare2')">
+          Play / Pause
+        </button>
+
+
+
+      <div id="videoCompare3" class="bal-container-small video-compare-container">
+
+        <!-- Right/full video -->
+        <div class="bal-after">
+          <video muted loop playsinline>
+            <source src="./static/videos/ours_362.mp4" type="video/mp4">
+          </video>
+          <div class="bal-afterPosition videoAfterLabel">Ours</div>
+        </div>
+
+        <!-- Left/clipped video -->
+        <div class="bal-before">
+          <div class="bal-before-inset">
+            <video muted loop playsinline>
+              <source src="./static/videos/gaussianpro_362.mp4" type="video/mp4">
+            </video>
+            <div class="bal-beforePosition videoBeforeLabel">GaussianPro</div>
+          </div>
+        </div>
+
+        <div class="bal-handle">
+          <span class="handle-left-arrow"></span>
+          <span class="handle-right-arrow"></span>
+        </div>
+
+      </div>
+      <button class="video-toggle-btn" onclick="toggleCompareVideo('videoCompare3')">
+        Play / Pause
+      </button>
+
+
+
+      <div id="videoCompare4" class="bal-container-small video-compare-container">
+
+        <!-- Right/full video -->
+        <div class="bal-after">
+          <video muted loop playsinline>
+            <source src="static/videos/ours_362.mp4" type="video/mp4">
+          </video>
+          <div class="bal-afterPosition videoAfterLabel">Ours</div>
+        </div>
+
+        <!-- Left/clipped video -->
+        <div class="bal-before">
+          <div class="bal-before-inset">
+            <video muted loop playsinline>
+              <source src="./static/videos/scaffold-gs_362.mp4" type="video/mp4">
+            </video>
+            <div class="bal-beforePosition videoBeforeLabel">Scaffold-GS</div>
+          </div>
+        </div>
+
+        <div class="bal-handle">
+          <span class="handle-left-arrow"></span>
+          <span class="handle-right-arrow"></span>
+        </div>
+
+      </div>
+      <button class="video-toggle-btn" onclick="toggleCompareVideo('videoCompare4')">
+        Play / Pause
+      </button>
+
+
+
+      <div id="videoCompare5" class="bal-container-small video-compare-container">
+
+        <!-- Right/full video -->
+        <div class="bal-after">
+          <video muted loop playsinline>
+            <source src="./static/videos/ours_362.mp4" type="video/mp4">
+          </video>
+          <div class="bal-afterPosition videoAfterLabel">Ours</div>
+        </div>
+
+        <!-- Left/clipped video -->
+        <div class="bal-before">
+          <div class="bal-before-inset">
+            <video muted loop playsinline>
+              <source src="./static/videos/3dgs_v1_362.mp4" type="video/mp4">
+            </video>
+            <div class="bal-beforePosition videoBeforeLabel">3DGS</div>
+          </div>
+        </div>
+
+        <div class="bal-handle">
+          <span class="handle-left-arrow"></span>
+          <span class="handle-right-arrow"></span>
+        </div>
+
+      </div>
+      <button class="video-toggle-btn" onclick="toggleCompareVideo('videoCompare5')">
+        Play / Pause
+      </button>
+
+
+
+
+
+
+
+
+        <div id="videoCompare6" class="bal-container-small video-compare-container">
+
+          <!-- Right/full video -->
+          <div class="bal-after">
+            <video muted loop playsinline>
+              <source src="./static/videos/ours_146.mp4" type="video/mp4">
+            </video>
+            <div class="bal-afterPosition videoAfterLabel">Ours</div>
+          </div>
+
+          <!-- Left/clipped video -->
+          <div class="bal-before">
+            <div class="bal-before-inset">
+              <video muted loop playsinline>
+                <source src="./static/videos/gs-lpm_146.mp4" type="video/mp4">
+              </video>
+              <div class="bal-beforePosition videoBeforeLabel">GS-LPM</div>
+            </div>
+          </div>
+
+          <div class="bal-handle">
+            <span class="handle-left-arrow"></span>
+            <span class="handle-right-arrow"></span>
+          </div>
+
+        </div>
+        <button class="video-toggle-btn" onclick="toggleCompareVideo('videoCompare6')">
+          Play / Pause
+        </button>
+
+
+
+        <div id="videoCompare7" class="bal-container-small video-compare-container">
+
+          <!-- Right/full video -->
+          <div class="bal-after">
+            <video muted loop playsinline>
+              <source src="./static/videos/ours_146.mp4" type="video/mp4">
+            </video>
+            <div class="bal-afterPosition videoAfterLabel">Ours</div>
+          </div>
+
+          <!-- Left/clipped video -->
+          <div class="bal-before">
+            <div class="bal-before-inset">
+              <video muted loop playsinline>
+                <source src="./static/videos/pixelgs_146.mp4" type="video/mp4">
+              </video>
+              <div class="bal-beforePosition videoBeforeLabel">Pixel-GS</div>
+            </div>
+          </div>
+
+          <div class="bal-handle">
+            <span class="handle-left-arrow"></span>
+            <span class="handle-right-arrow"></span>
+          </div>
+
+        </div>
+        <button class="video-toggle-btn" onclick="toggleCompareVideo('videoCompare7')">
+          Play / Pause
+        </button>
+
+
+
+      <div id="videoCompare8" class="bal-container-small video-compare-container">
+
+        <!-- Right/full video -->
+        <div class="bal-after">
+          <video muted loop playsinline>
+            <source src="./static/videos/ours_146.mp4" type="video/mp4">
+          </video>
+          <div class="bal-afterPosition videoAfterLabel">Ours</div>
+        </div>
+
+        <!-- Left/clipped video -->
+        <div class="bal-before">
+          <div class="bal-before-inset">
+            <video muted loop playsinline>
+              <source src="./static/videos/gaussianpro_146.mp4" type="video/mp4">
+            </video>
+            <div class="bal-beforePosition videoBeforeLabel">GaussianPro</div>
+          </div>
+        </div>
+
+        <div class="bal-handle">
+          <span class="handle-left-arrow"></span>
+          <span class="handle-right-arrow"></span>
+        </div>
+
+      </div>
+      <button class="video-toggle-btn" onclick="toggleCompareVideo('videoCompare8')">
+        Play / Pause
+      </button>
+
+
+
+      <div id="videoCompare9" class="bal-container-small video-compare-container">
+
+        <!-- Right/full video -->
+        <div class="bal-after">
+          <video muted loop playsinline>
+            <source src="static/videos/ours_146.mp4" type="video/mp4">
+          </video>
+          <div class="bal-afterPosition videoAfterLabel">Ours</div>
+        </div>
+
+        <!-- Left/clipped video -->
+        <div class="bal-before">
+          <div class="bal-before-inset">
+            <video muted loop playsinline>
+              <source src="./static/videos/scaffold-gs_146.mp4" type="video/mp4">
+            </video>
+            <div class="bal-beforePosition videoBeforeLabel">Scaffold-GS</div>
+          </div>
+        </div>
+
+        <div class="bal-handle">
+          <span class="handle-left-arrow"></span>
+          <span class="handle-right-arrow"></span>
+        </div>
+
+      </div>
+      <button class="video-toggle-btn" onclick="toggleCompareVideo('videoCompare9')">
+        Play / Pause
+      </button>
+
+
+
+      <div id="videoCompare10" class="bal-container-small video-compare-container">
+
+        <!-- Right/full video -->
+        <div class="bal-after">
+          <video muted loop playsinline>
+            <source src="./static/videos/ours_146.mp4" type="video/mp4">
+          </video>
+          <div class="bal-afterPosition videoAfterLabel">Ours</div>
+        </div>
+
+        <!-- Left/clipped video -->
+        <div class="bal-before">
+          <div class="bal-before-inset">
+            <video muted loop playsinline>
+              <source src="./static/videos/3dgs_v1_146.mp4" type="video/mp4">
+            </video>
+            <div class="bal-beforePosition videoBeforeLabel">3DGS</div>
+          </div>
+        </div>
+
+        <div class="bal-handle">
+          <span class="handle-left-arrow"></span>
+          <span class="handle-right-arrow"></span>
+        </div>
+
+      </div>
+      <button class="video-toggle-btn" onclick="toggleCompareVideo('videoCompare10')">
+        Play / Pause
+      </button>
+
+
+
+
+
+      </div>
+    </div>
+  </div>
+</section>
+<!--/ Results 2. -->
+
+
+
+
+
+
+
+
+<!-- Results 3. -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered" style="margin-bottom: 20px;">
+      <div class="column is-full">
+        <h2 class="title is-3" style="font-weight: bold;">Initial Points Comparison</h2>
+
+        <div class="content has-text-justified">
+          <p>
+            Initial anchor distribution. Visualization of initial anchors for two scenes. Compared with SfM,
+            our method provides denser and more balanced scene coverage, including textureless road regions
+            and high-frequency structures.
+          </p>
+        </div>
+
+        <div id="results-carousel" class="carousel results-carousel">
+          <div class="item">
+            <div class="video-label-wrapper">
+              <video poster="" autoplay controls muted loop playsinline>
+                <source src="./static/videos/init_019.mp4" type="video/mp4">
+              </video>
+
+              <div class="video-label label-left">Scene</div>
+              <div class="video-label label-center">SfM Initialization</div>
+              <div class="video-label label-right">Our Initialization</div>
+            </div>
+          </div>
+
+          <div class="item">
+            <div class="video-label-wrapper">
+              <video poster="" autoplay controls muted loop playsinline>
+                <source src="./static/videos/init_081.mp4" type="video/mp4">
+              </video>
+
+              <div class="video-label label-left">Scene</div>
+              <div class="video-label label-center">SfM Initialization</div>
+              <div class="video-label label-right">Our Initialization</div>
+            </div>
+          </div>
+
+          <div class="item">
+            <div class="video-label-wrapper">
+              <video poster="" autoplay controls muted loop playsinline>
+                <source src="./static/videos/init_362.mp4" type="video/mp4">
+              </video>
+
+              <div class="video-label label-left">Scene</div>
+              <div class="video-label label-center">SfM Initialization</div>
+              <div class="video-label label-right">Our Initialization</div>
+            </div>
+          </div>
+
+
+          <div class="item">
+            <div class="video-label-wrapper">
+              <video poster="" autoplay controls muted loop playsinline>
+                <source src="./static/videos/init_495.mp4" type="video/mp4">
+              </video>
+
+              <div class="video-label label-left">Scene</div>
+              <div class="video-label label-center">SfM Initialization</div>
+              <div class="video-label label-right">Our Initialization</div>
+            </div>
+          </div>
+
+          <div class="item">
+            <div class="video-label-wrapper">
+              <video poster="" autoplay controls muted loop playsinline>
+                <source src="./static/videos/init_scene_041.mp4" type="video/mp4">
+              </video>
+
+              <div class="video-label label-left">Scene</div>
+              <div class="video-label label-center">SfM Initialization</div>
+              <div class="video-label label-right">Our Initialization</div>
+            </div>
+          </div>
+
+          <div class="item">
+            <div class="video-label-wrapper">
+              <video poster="" autoplay controls muted loop playsinline>
+                <source src="./static/videos/init_scene_078.mp4" type="video/mp4">
+              </video>
+
+              <div class="video-label label-left">Scene</div>
+              <div class="video-label label-center">SfM Initialization</div>
+              <div class="video-label label-right">Our Initialization</div>
+            </div>
+          </div>
+        </div>
+
+
+      </div>
+    </div>
+  </div>
+</section>
+<!--/ Results 3. -->
+
+
+
+</body>
+</html>
