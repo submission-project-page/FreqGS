@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Title</title>
+
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
+
+  <link rel="stylesheet" href=".//static/css/bulma.min.css">
+  <link rel="stylesheet" href=".//static/css/bulma-carousel.min.css">
+  <link rel="stylesheet" href=".//static/css/bulma-slider.min.css">
+  <link rel="stylesheet" href=".//static/css/fontawesome.all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href=".//static/css/index.css">
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script defer src=".//static/js/fontawesome.all.min.js"></script>
+  <script src=".//static/js/bulma-carousel.min.js"></script>
+  <script src=".//static/js/bulma-slider.min.js"></script>
+  <script src=".//static/js/index.js"></script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+
+
+<body>
+
+<!-- Title/Authors/Icons. -->
+<section class="hero">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered">
+        <div class="column has-text-centered">
+          <!-- Title. -->
+          <h1 class="title is-2 publication-title">
+            <img src="" alt="" style="height: 1.5em; vertical-align: middle;">
+            Rebuttal Results for
+            <br> FreqGS: Frequency-Guided Gaussian Splatting
+            <br> for High-Fidelity Novel View Synthesis
+            <br> from Monocular Street Scenes
+          </h1>
+          <!--/ Title. -->
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!--/ Title/Authors/Icons. -->
+
+
+
+
+
+<!-- Extrapolation Results. -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered" style="margin-bottom: 0;">
+      <div class="column is-full">
+        <h2 class="title is-3" style="font-weight: bold; margin-bottom: 20px;">Extrapolation Results</h2>
+        <div class="content has-text-justified">
+          <div class="content has-text-centered">
+            <img src=".//static/images/r_extrapolation1.jpg"
+                 style="width: 100%; max-width: 100%; height: auto; border-radius: 16px;"
+                 alt=""/>
+          </div>
+          <p>
+          <strong>Figure 1:</strong> Qualitative comparison under increasing viewpoint extrapolation. Rendering
+            results are shown for the original test view and for mild, moderate, and strong lateral camera extrapolation.
+            As the camera moves farther from the observed trajectory, the baseline methods exhibit increasing
+            distortions, duplicated or curved lane markings, and blurred road boundaries. Our method maintains
+            more stable and continuous lane structures under mild and moderate extrapolation,
+            while also showing reduced distortion under strong extrapolation. Nevertheless, all methods degrade
+            as the viewpoint moves substantially beyond the training trajectory, highlighting the difficulty of
+            reconstructing regions under monocular-view constraints.
+            Please zoom in on the figure for a clearer visualization of the results.
+          </p>
+          <br> <br> <br>
+
+          <div class="content has-text-centered">
+            <img src=".//static/images/r_extrapolation2.jpg"
+                 style="width: 100%; max-width: 100%; height: auto; border-radius: 16px;"
+                 alt=""/>
+          </div>
+          <p>
+          <strong>Figure 2:</strong> Qualitative comparison under increasing viewpoint extrapolation. Rendering
+            results are shown for the original test view and for mild, moderate, and strong lateral camera extrapolation.
+            The dashed boxes indicate selected sidewalk and road-boundary regions, and the corresponding enlarged
+            views highlight local geometric distortions. As the camera moves farther from the observed trajectory,
+            the baseline methods increasingly produce blurred or irregular curb and sidewalk structures.
+            Our method preserves more continuous road boundaries and more coherent sidewalk geometry under mild and
+            moderate extrapolation, while showing comparatively fewer distortions under strong extrapolation.
+            However, all methods degrade under large viewpoint shifts because these regions are weakly constrained
+            by the monocular training trajectory.
+            Please zoom in on the figure for a clearer visualization of the results.
+          </p>
+          <br> <br> <br>
+
+          <div class="content has-text-centered">
+            <img src=".//static/images/r_extrapolation3.jpg"
+                 style="width: 100%; max-width: 100%; height: auto; border-radius: 16px;"
+                 alt=""/>
+          </div>
+          <p>
+          <strong>Figure 3:</strong> Comparison of high-frequency road-text preservation under increasing viewpoint
+            extrapolation. Rendering results are shown for the original test view and for mild, moderate, and strong
+            lateral camera extrapolation. The dashed red boxes identify the road text, while the enlarged views
+            highlight changes in its structure. As the viewpoint moves farther from the training trajectory,
+            the baseline methods increasingly blur, stretch, duplicate, or deform the “HUMP” marking.
+            Our method preserves the text more clearly under mild and moderate extrapolation and maintains
+            comparatively better structural consistency under strong extrapolation. Nevertheless, all methods
+            show degradation at large viewpoint shifts due to the monocular training trajectory.
+            Please zoom in on the figure for a clearer visualization of the results.
+          </p>
+          <br> <br> <br>
+
+          <div class="content has-text-centered">
+            <img src=".//static/images/r_extrapolation4.jpg"
+                 style="width: 100%; max-width: 100%; height: auto; border-radius: 16px;"
+                 alt=""/>
+          </div>
+          <p>
+          <strong>Figure 4:</strong> Qualitative comparison of lane-boundary preservation under increasing viewpoint
+            extrapolation. Rendering results are shown for the original test view and for mild, moderate, and strong
+            lateral camera extrapolation. As the camera moves farther from the training trajectory, the baseline
+            methods increasingly produce blurred, duplicated, curved, or discontinuous lane markings and road
+            boundaries. Our method preserves a more continuous lane boundary and maintains comparatively stable
+            road structure in the rendered images under mild and moderate extrapolation, while showing fewer distortions under strong
+            extrapolation. Nevertheless, all methods degrade under large viewpoint shifts because the extrapolated
+            regions are only weakly constrained by the monocular training views.
+            Please zoom in on the figure for a clearer visualization of the results.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!--/ Extrapolation Results. -->
+
+
+
+
+
+<!-- Ablation Results. -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered" style="margin-bottom: 0;">
+      <div class="column is-full">
+        <h2 class="title is-3" style="font-weight: bold; margin-bottom: 20px;">Ablation Results</h2>
+        <div class="content has-text-justified">
+          <div class="content has-text-centered">
+            <img src=".//static/images/r_ablation_woDens.jpg"
+                 style="width: 100%; max-width: 100%; height: auto; border-radius: 16px;"
+                 alt=""/>
+          </div>
+          <p>
+          <strong>Figure 5:</strong> Qualitative ablation of the proposed densification strategy. Renderings produced
+            by the full model (<strong>Ours</strong>) and the model without densification
+            (<strong>Ours w/o Dens</strong>) are compared on two street scenes.
+            The red dashed boxes indicate high-frequency regions, and the solid red boxes show enlarged views.
+            Without densification, thin structures such as the streetlight and overhead power lines become blurred,
+            incomplete, or disappear. In contrast, the full model allocates additional Gaussians to these
+            under-reconstructed regions, resulting in sharper and more continuous recovery of fine structures.
+          </p>
+          <br> <br> <br>
+
+          <div class="content has-text-centered">
+            <img src=".//static/images/r_ablation_woFreq.jpg"
+                 style="width: 100%; max-width: 100%; height: auto; border-radius: 16px;"
+                 alt=""/>
+          </div>
+          <p>
+          <strong>Figure 6:</strong> Qualitative ablation of the frequency-guided initialization. Renderings produced
+            by the full model (<strong>Ours</strong>) and the model without frequency guidance (<strong>Ours w/o Freq</strong>)
+            are compared on two street scenes. The dashed boxes indicate selected high-frequency regions, and the
+            corresponding solid boxes show enlarged views. Without frequency guidance, thin and distant structures,
+            including palm-tree trunks, background boundaries, utility wires, and lattice-like building details,
+            are more blurred or distorted. In contrast, the full model provides better initial support in these
+            detailed regions, resulting in sharper and more structurally consistent reconstructions in the images.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!--/ Ablation Results. -->
+
+
+
+
+
+<!-- NVS. -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered" style="margin-bottom: 0;">
+      <div class="column is-full">
+        <h2 class="title is-3" style="font-weight: bold; margin-bottom: 20px;">Novel View Synthesis Results</h2>
+        <div class="content has-text-justified">
+          <div class="content has-text-centered">
+            <img src=".//static/images/r_novel_view_comparison1.jpg"
+                 style="width: 100%; max-width: 100%; height: auto; border-radius: 16px;"
+                 alt=""/>
+          </div>
+          <p>
+          <strong>Figure 7:</strong> Region-specific comparison of high-frequency reconstruction quality.
+            The red and green dashed boxes indicate selected high-frequency regions, and the corresponding solid boxes
+            show enlarged views. PSNR, SSIM, and LPIPS are computed separately within each highlighted region.
+            Compared with the baselines, our method more accurately preserves lane markings, road text,
+            thin boundaries, and small road-surface structures, achieving higher PSNR and SSIM and lower LPIPS
+            in most evaluated regions. These results demonstrate that the proposed method improves local reconstruction
+            quality in task-relevant detailed areas rather than only enhancing overall perceptual sharpness.
+          </p>
+          <br> <br> <br>
+
+          <div class="content has-text-centered">
+            <img src=".//static/images/r_novel_view_comparison2.jpg"
+                 style="width: 100%; max-width: 100%; height: auto; border-radius: 16px;"
+                 alt=""/>
+          </div>
+          <p>
+          <strong>Figure 8:</strong> Region-specific comparison of high-frequency reconstruction quality. The red and
+            green dashed boxes indicate selected high-frequency road-surface regions, and the corresponding solid boxes
+            show enlarged views. PSNR, SSIM, and LPIPS are computed separately within each highlighted region.
+            Compared with the baselines, our method better preserves subtle pavement textures, cracks, curb boundaries,
+            and distant road details, while achieving higher PSNR and SSIM and lower LPIPS across the evaluated regions.
+            These results show that the proposed method improves the reconstruction of locally detailed and weakly
+            textured surfaces rather than only increasing global image sharpness.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!--/ NVS. -->
+
+
+
+
+
+<!-- NVS_PC_Depth. -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered" style="margin-bottom: 0;">
+      <div class="column is-full">
+        <h2 class="title is-3" style="font-weight: bold; margin-bottom: 20px;">High-Frequency Detail Reconstruction and Geometric Consistency</h2>
+        <div class="content has-text-justified">
+          <div class="content has-text-centered">
+            <img src=".//static/images/r_nvs_pc_depth1.jpg"
+                 style="width: 100%; max-width: 100%; height: auto; border-radius: 16px;"
+                 alt=""/>
+          </div>
+          <p>
+          <strong>Figure 9:</strong> Comparison of region-specific reconstruction, final Gaussian distributions, and
+            rendered depth maps. <strong>The left column</strong> shows rendered RGB images, with the purple and white
+            boxes identifying high-frequency regions containing road text and drain cover; the corresponding crops report
+            regional PSNR, SSIM, and LPIPS. <strong>The middle column</strong> visualizes the rendered depths of final
+            Gaussian centers, showing that our method provides denser spatial support in the selected detailed regions
+            while maintaining coverage across the scene. <strong>The right column</strong> presents the rendered depth
+            maps. Compared with the baselines, our method more accurately reconstructs the highlighted structures
+            and produces a smoother, more spatially coherent road-depth representation with fewer local irregularities.
+            These results indicate that the proposed method improves not only regional appearance
+            quality but also the geometric consistency of high-frequency scene structures.
+          </p>
+          <br> <br> <br>
+
+          <div class="content has-text-centered">
+            <img src=".//static/images/r_nvs_pc_depth2.jpg"
+                 style="width: 100%; max-width: 100%; height: auto; border-radius: 16px;"
+                 alt=""/>
+          </div>
+          <p>
+          <strong>Figure 10:</strong> Comparison of region-specific reconstruction, final Gaussian distributions,
+            and rendered depth maps. <strong>The left column</strong> presents rendered RGB images, where the purple
+            and white boxes highlight fine road-surface regions; enlarged views and the corresponding regional
+            PSNR, SSIM, and LPIPS values are also shown. <strong>The middle column</strong> visualizes the rendered depths of final
+            Gaussian centers. <strong>The right column</strong> shows the corresponding rendered depth maps.
+            Compared with the baselines, our method provides denser Gaussian support in the highlighted regions,
+            more accurately reconstructs subtle pavement textures, and produces a smoother and more spatially coherent
+            road-depth surface with fewer local artifacts. These results indicate that the proposed method improves
+            both fine-detail reconstruction and geometric consistency.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!--/ NVS_PC_Depth. -->
+
+
+
+
+
+<!-- NVS_FinalPC. -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered" style="margin-bottom: 0;">
+      <div class="column is-full">
+        <h2 class="title is-3" style="font-weight: bold; margin-bottom: 20px;">Final Gaussian Center Distributions</h2>
+        <div class="content has-text-justified">
+          <div class="content has-text-centered">
+            <img src=".//static/images/r_nvs_final_pc.jpg"
+                 style="width: 100%; max-width: 100%; height: auto; border-radius: 16px;"
+                 alt=""/>
+          </div>
+          <p>
+            <strong>Figure 11:</strong> Comparison of the final Gaussian distributions across multiple street scenes.
+            Each point corresponds to the depth value of a Gaussian center. Ground-truth images are shown in the first
+            row, followed by visualizations of the Gaussian distributions produced by each method. Compared with the
+            baselines, our method provides denser and more spatially balanced Gaussian coverage across both foreground
+            road regions and surrounding scene structures, including trees, vehicles, boundaries, and distant objects.
+            Several baseline methods leave parts of the road sparsely represented or concentrate Gaussians primarily
+            around dominant appearance structures. In contrast, our frequency-guided initialization and adaptive
+            densification produce more complete scene coverage, supporting finer structural reconstruction and more
+            consistent geometry across the evaluated views.
+          </p>
+          <p>
+            We also compare against Scaffold-GS*, which uses the same number of initial anchors as our method.
+            Despite this matched anchor count, Scaffold-GS* does not place or densify the anchors as effectively in
+            high-frequency regions and may allocate anchors to less informative or empty areas. Therefore, its
+            reconstruction still shows missing fine structures and less consistent geometry, including in interpolated
+            views. This comparison suggests that the improvement does not arise simply from using more anchors, but
+            from their frequency-aware placement and subsequent adaptive densification.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!--/ NVS_FinalPC. -->
+
+
+
+
+
+<!-- Limitations. -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered" style="margin-bottom: 0;">
+      <div class="column is-full">
+        <h2 class="title is-3" style="font-weight: bold; margin-bottom: 20px;">Limitations</h2>
+        <div class="content has-text-justified">
+          <div class="content has-text-centered">
+            <img src=".//static/images/r_limitations_extrapolation.jpg"
+                 style="width: 100%; max-width: 100%; height: auto; border-radius: 16px;"
+                 alt=""/>
+          </div>
+          <p>
+          <strong>Figure 12:</strong> Limitation under extrapolated viewpoints. Renderings from the standard evaluation
+            trajectory (<strong>Ours</strong>) are compared with renderings from extrapolated camera positions
+            (<strong>Ours w/ Extrapolation</strong>) on two street scenes. The dashed red boxes indicate selected fine
+            structures, and the solid red boxes show enlarged views. Although the proposed method reconstructs these
+            structures clearly near the observed trajectory, larger camera shifts can introduce blurring, deformation,
+            and ghosting around thin or weakly constrained objects, such as traffic signs and streetlights. These
+            results highlight the remaining difficulty of recovering geometrically consistent content in regions
+            with under monocular-view constraints.
+          </p>
+          <br> <br> <br>
+
+          <div class="content has-text-centered">
+            <img src=".//static/images/r_limitations_dynamic.jpg"
+                 style="width: 100%; max-width: 100%; height: auto; border-radius: 16px;"
+                 alt=""/>
+          </div>
+          <p>
+          <strong>Figure 13:</strong> Examples of failure cases of FreqGS in scenes containing dynamic objects, such as moving cars and pedestrians. Since FreqGS is primarily designed for static street scenes, temporally inconsistent object motion across frames can lead to incorrect Gaussian placement and unstable geometry. As a result, dynamic regions may exhibit ghosting artifacts, blurred boundaries, or incomplete reconstructions.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!--/ Limitations. -->
+
+
+
+
+
+
+</body>
+</html>
