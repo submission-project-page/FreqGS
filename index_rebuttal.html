@@ -179,6 +179,36 @@
             are more blurred or distorted. In contrast, the full model provides better initial support in these
             detailed regions, resulting in sharper and more structurally consistent reconstructions in the images.
           </p>
+          <br> <br> <br>
+
+          <p>
+          <strong>Table 1:</strong> Scene-level ablation analysis on the Waymo and Wayve datasets. The full model is
+            compared with variants without frequency-guided initialization (w/o Init), adaptive densification
+            (w/o Dens), and the frequency-based loss (w/o Lfreq). Values report the mean ± standard deviation
+            across scenes, mean paired gain, wins/ties/losses, and two-sided paired Wilcoxon signed-rank p-values.
+            For PSNR and SSIM, the paired gain is computed as Ours − Ablated; for LPIPS, it is computed as
+            Ablated − Ours, so positive values consistently indicate better performance by the full model.
+          </p>
+          <div class="content has-text-centered">
+            <img src=".//static/images/r_ablation_table1.jpg"
+                 style="width: 100%; max-width: 100%; height: auto; border-radius: 16px;"
+                 alt=""/>
+          </div>
+          <br> <br> <br>
+
+          <p>
+          <strong>Table 2:</strong> Scene-level ablation of semantic guidance and frequency sampling on Waymo and Wayve.
+            Values report the mean ± standard deviation
+            across scenes, mean paired gain, wins/ties/losses, and two-sided paired Wilcoxon signed-rank p-values.
+            For PSNR and SSIM, the paired gain is computed as Ours − Ablated; for LPIPS, it is computed as
+            Ablated − Ours, so positive values consistently indicate better performance by the full model.
+          </p>
+          <div class="content has-text-centered">
+            <img src=".//static/images/r_ablation_table2.jpg"
+                 style="width: 100%; max-width: 100%; height: auto; border-radius: 16px;"
+                 alt=""/>
+          </div>
+
         </div>
       </div>
     </div>
